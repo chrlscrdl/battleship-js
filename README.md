@@ -1,10 +1,10 @@
-# 🛳️ Battleship JS
+# Battleship JS
 
 A simple Battleship game built using **HTML**, **CSS**, **JavaScript**, and **jQuery** — showcasing fundamental web development concepts such as DOM manipulation, event handling, and basic game logic.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 battleship-js/
@@ -17,7 +17,7 @@ battleship-js/
 
 ---
 
-## ⚙️ Installation
+## Installation
 
 Make sure you have **Node.js** and **npm** installed.
 
@@ -35,7 +35,7 @@ Make sure you have **Node.js** and **npm** installed.
    ```
 ---
 
-## 🚀 Usage
+## Usage
 
 1. Run the program:
    ```bash
@@ -45,38 +45,38 @@ Make sure you have **Node.js** and **npm** installed.
 
 ---
 
-## 🧠 Concepts Demonstrated
+## Concepts Demonstrated
 
-### 🧩 HTML
+### HTML
 - Semantic structure for grids and UI elements  
 - Buttons and toggles for user interactions  
 - Dynamic list items for user action history
 
-### 🎨 CSS
+### CSS
 - Grid layout for the game board  
 - Hover and click effects for interactivity  
 - Responsive design principles  
 
-### ⚙️ JavaScript
+### JavaScript
 - Core logic for placing ships and tracking hits/misses  
 - Event handling for user clicks  
 - Dynamic DOM updates for board state  
 
-### 💡 jQuery
+### jQuery
 - Simplified DOM manipulation and event binding  
 - Animations and UI feedback  
 - Cleaner and more readable syntax for JS logic  
 
 ---
 
-## 🧹 Development Tools
+## Development Tools
 
 - **ESLint** — for enforcing clean, consistent JavaScript code  
 - **Node.js + npm** — for managing dependencies  
 
 ---
 
-## 💬 Future Enhancements
+## Future Enhancements
 - Improve AI opponent logic  
 - Implement score tracking  
 - Add sound effects and animations
@@ -84,5 +84,5 @@ Make sure you have **Node.js** and **npm** installed.
 
 ---
 
-## 📜 License
+## License
 This project is open-source and available under the [MIT License](LICENSE).
