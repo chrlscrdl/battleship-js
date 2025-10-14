@@ -89,6 +89,11 @@ Make sure you have **Node.js** and **npm** installed.
 - Add sound effects and animations
 - Improve overall UI interface  
 
+## Project Information
+- **Author:** Charles  
+- **Date Created:** October 2023  
+- **Last Updated:**
+
 ---
 
 ## License
