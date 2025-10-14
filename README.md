@@ -1,8 +1,15 @@
 # Battleship JS
 
-A simple Battleship game built using **HTML**, **CSS**, **JavaScript**, and **jQuery** — showcasing fundamental web development concepts such as DOM manipulation, event handling, and basic game logic.
+A simple Battleship game built using **HTML**, **CSS**, **JavaScript**, and **jQuery** — showcasing fundamental web development concepts such as DOM manipulation, event handling, and basic game logic. Implmented using OOP basics
 
 ---
+
+## Features
+- **Modular structure** — implemented using **basic OOP concepts** to organize game components such as ships, boards, and players for better maintainability and scalability.
+- **Grid-based gameplay** — automated gameplay that place and hit ships on a dynamic board.  
+- **Interactive UI** — built with HTML and styled using CSS.  
+- **Game logic with JavaScript** — includes hit detection, turn management, and win conditions.  
+- **jQuery integration** — simplifies DOM manipulation and event handling.  
 
 ## Project Structure
 
